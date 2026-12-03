@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Applicant Status Assistant</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <div>
+        <h1 data-i18n="title">Applicant Status Assistant</h1>
+        <p class="muted" data-i18n="subtitle">Example Verify · demo with synthetic data</p>
+      </div>
+      <button id="lang" type="button" aria-label="Switch language">العربية</button>
+    </header>
+
+    <form id="verify">
+      <p data-i18n="verifyIntro">First, confirm who you are.</p>
+      <button id="load-sample" class="secondary" type="button" data-i18n="loadSample">Use sample details</button>
+      <label><span data-i18n="caseRef">Case reference</span>
+        <input name="case_ref" placeholder="EV-0003" required pattern="[Ee][Vv]-\d{4}" dir="ltr">
+      </label>
+      <label><span data-i18n="dob">Date of birth</span>
+        <input name="date_of_birth" type="date" required dir="ltr">
+      </label>
+      <button type="submit" data-i18n="verifyButton">Continue</button>
+      <p id="verify-error" class="error" role="alert"></p>
+    </form>
+
+    <section id="chat" hidden>
+      <p class="muted"><span data-i18n="signedIn">Verified case</span> <strong id="case" dir="ltr"></strong></p>
+      <p class="muted" data-i18n="chatExample">Try asking which documents are missing.</p>
+      <ol id="messages" aria-live="polite"></ol>
+      <form id="ask">
+        <input name="message" autocomplete="off" required maxlength="1000" dir="auto"
+               data-i18n-placeholder="askPlaceholder" placeholder="Ask about your case…">
+        <button type="submit" data-i18n="send">Send</button>
+      </form>
+      <button id="switch-case" class="secondary" type="button" data-i18n="switchCase">Clear chat and switch case</button>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

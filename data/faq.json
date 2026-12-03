@@ -1,0 +1,302 @@
+[
+  {
+    "id": "faq-01",
+    "topic": "fees",
+    "en": {
+      "question": "How much does a verification cost?",
+      "answer": "A standard verification costs 120 US dollars per degree. The fee covers contacting the university and issuing the report."
+    },
+    "ar": {
+      "question": "كم تكلفة التحقق؟",
+      "answer": "تكلفة التحقق العادي 120 دولاراً أمريكياً لكل شهادة. تشمل الرسوم التواصل مع الجامعة وإصدار التقرير."
+    }
+  },
+  {
+    "id": "faq-02",
+    "topic": "fees",
+    "en": {
+      "question": "How do I pay the verification fee?",
+      "answer": "Pay the fee in the applicant portal by card, or by bank transfer using the details shown on your case page."
+    },
+    "ar": {
+      "question": "كيف أدفع رسوم التحقق؟",
+      "answer": "ادفع الرسوم في بوابة المتقدمين بالبطاقة، أو بتحويل بنكي باستخدام البيانات الظاهرة في صفحة ملفك."
+    }
+  },
+  {
+    "id": "faq-03",
+    "topic": "fees",
+    "en": {
+      "question": "Can I get a refund of the fee?",
+      "answer": "A full refund is possible before your case is sent to the university. After that the fee is not refundable. Refund requests are decided by staff."
+    },
+    "ar": {
+      "question": "هل يمكن استرداد الرسوم؟",
+      "answer": "يمكن استرداد الرسوم كاملة قبل إرسال ملفك إلى الجامعة. بعد ذلك لا تُسترد الرسوم. يقرر الموظفون في طلبات الاسترداد."
+    }
+  },
+  {
+    "id": "faq-04",
+    "topic": "fees",
+    "en": {
+      "question": "Is there an express or urgent service?",
+      "answer": "Yes. Express service costs 60 US dollars extra and puts your case first in our queue. It cannot make the university reply faster."
+    },
+    "ar": {
+      "question": "هل توجد خدمة مستعجلة؟",
+      "answer": "نعم. الخدمة المستعجلة تكلف 60 دولاراً إضافية وتضع ملفك في مقدمة الدور لدينا، لكنها لا تسرّع رد الجامعة."
+    }
+  },
+  {
+    "id": "faq-05",
+    "topic": "fees",
+    "en": {
+      "question": "I paid but my case still says fee pending. Why?",
+      "answer": "Card payments are confirmed within 1 working day and bank transfers within 3 working days. After that, the status changes by itself."
+    },
+    "ar": {
+      "question": "دفعت الرسوم لكن الملف ما زال بانتظار الدفع، لماذا؟",
+      "answer": "يتم تأكيد الدفع بالبطاقة خلال يوم عمل واحد، والتحويل البنكي خلال 3 أيام عمل. بعدها تتغير الحالة تلقائياً."
+    }
+  },
+  {
+    "id": "faq-06",
+    "topic": "documents",
+    "en": {
+      "question": "Which documents do I need to submit?",
+      "answer": "You need four documents: your degree certificate, your academic transcript, a copy of your passport, and the signed consent form."
+    },
+    "ar": {
+      "question": "ما المستندات المطلوبة؟",
+      "answer": "تحتاج إلى أربعة مستندات: شهادة التخرج، وكشف الدرجات، وصورة جواز السفر، ونموذج الموافقة الموقّع."
+    }
+  },
+  {
+    "id": "faq-07",
+    "topic": "documents",
+    "en": {
+      "question": "Which file formats and sizes can I upload?",
+      "answer": "Upload PDF, JPG or PNG files up to 10 MB each. Use clear colour scans that show all four edges of the page."
+    },
+    "ar": {
+      "question": "ما صيغ الملفات والأحجام المسموح برفعها؟",
+      "answer": "ارفع ملفات PDF أو JPG أو PNG بحجم لا يزيد عن 10 ميغابايت لكل ملف. استخدم مسحاً ملوناً واضحاً يظهر حواف الصفحة الأربع."
+    }
+  },
+  {
+    "id": "faq-08",
+    "topic": "documents",
+    "en": {
+      "question": "Do my documents need a translation?",
+      "answer": "Documents in Arabic or English need no translation. Documents in any other language need a certified translation into Arabic or English."
+    },
+    "ar": {
+      "question": "هل تحتاج مستنداتي إلى ترجمة؟",
+      "answer": "المستندات بالعربية أو الإنجليزية لا تحتاج إلى ترجمة. المستندات بأي لغة أخرى تحتاج إلى ترجمة معتمدة إلى العربية أو الإنجليزية."
+    }
+  },
+  {
+    "id": "faq-09",
+    "topic": "documents",
+    "en": {
+      "question": "Why was my document rejected?",
+      "answer": "Documents are usually rejected because the scan is unclear, the edges are cut off, or the name does not match the passport. Upload a new copy in the portal."
+    },
+    "ar": {
+      "question": "لماذا تم رفض مستندي؟",
+      "answer": "يُرفض المستند عادة لأن المسح غير واضح، أو حواف الصفحة مقطوعة، أو الاسم لا يطابق جواز السفر. ارفع نسخة جديدة في البوابة."
+    }
+  },
+  {
+    "id": "faq-10",
+    "topic": "documents",
+    "en": {
+      "question": "The name on my certificate is different from my passport. What do I do?",
+      "answer": "Upload an official proof of the name change, such as a marriage certificate or a name change document, together with your certificate."
+    },
+    "ar": {
+      "question": "الاسم في شهادتي مختلف عن جواز السفر، ماذا أفعل؟",
+      "answer": "ارفع إثباتاً رسمياً لتغيير الاسم، مثل عقد الزواج أو وثيقة تغيير الاسم، مع شهادتك."
+    }
+  },
+  {
+    "id": "faq-11",
+    "topic": "documents",
+    "en": {
+      "question": "Do I need to send my original documents?",
+      "answer": "No. We only need scans uploaded in the portal. Never post original certificates to Example Verify."
+    },
+    "ar": {
+      "question": "هل أرسل المستندات الأصلية؟",
+      "answer": "لا. نحتاج فقط إلى نسخ ممسوحة ترفعها في البوابة. لا ترسل الشهادات الأصلية بالبريد إلى Example Verify."
+    }
+  },
+  {
+    "id": "faq-12",
+    "topic": "timelines",
+    "en": {
+      "question": "How long does a verification take?",
+      "answer": "Most verifications take 15 to 30 working days from the day all documents and the fee are received. The university's reply time is the biggest factor."
+    },
+    "ar": {
+      "question": "كم يستغرق التحقق؟",
+      "answer": "يستغرق معظم التحقق من 15 إلى 30 يوم عمل من يوم استلام جميع المستندات والرسوم. وقت رد الجامعة هو العامل الأكبر."
+    }
+  },
+  {
+    "id": "faq-13",
+    "topic": "timelines",
+    "en": {
+      "question": "Why is my verification taking longer than expected?",
+      "answer": "Delays usually come from the university: slow replies, holidays, or archived records. We keep following up until they answer."
+    },
+    "ar": {
+      "question": "لماذا يتأخر التحقق أكثر من المتوقع؟",
+      "answer": "يأتي التأخير عادة من الجامعة: بطء الرد أو العطلات أو السجلات المؤرشفة. نستمر في المتابعة حتى ترد."
+    }
+  },
+  {
+    "id": "faq-14",
+    "topic": "timelines",
+    "en": {
+      "question": "What does sent to university mean?",
+      "answer": "It means we sent your documents to the university and are waiting for it to confirm them. You do not need to do anything at this stage."
+    },
+    "ar": {
+      "question": "ماذا تعني حالة تم الإرسال إلى الجامعة؟",
+      "answer": "تعني أننا أرسلنا مستنداتك إلى الجامعة وننتظر تأكيدها. لا تحتاج إلى أي إجراء في هذه المرحلة."
+    }
+  },
+  {
+    "id": "faq-15",
+    "topic": "timelines",
+    "en": {
+      "question": "Can you make the university reply faster?",
+      "answer": "We send the university a reminder every 5 working days, but we cannot force it to reply sooner."
+    },
+    "ar": {
+      "question": "هل يمكنكم جعل الجامعة ترد أسرع؟",
+      "answer": "نرسل تذكيراً للجامعة كل 5 أيام عمل، لكن لا يمكننا إلزامها بالرد أسرع."
+    }
+  },
+  {
+    "id": "faq-16",
+    "topic": "timelines",
+    "en": {
+      "question": "When and how do I receive my verification report?",
+      "answer": "When the case is completed you get an email, and you can download the report as a PDF from the portal."
+    },
+    "ar": {
+      "question": "متى وكيف أستلم تقرير التحقق؟",
+      "answer": "عند اكتمال الملف تصلك رسالة بريد إلكتروني، ويمكنك تنزيل التقرير بصيغة PDF من البوابة."
+    }
+  },
+  {
+    "id": "faq-17",
+    "topic": "consent",
+    "en": {
+      "question": "What is the consent form and why do you need it?",
+      "answer": "The consent form is your written permission for Example Verify to contact your university and receive your records. Without it we cannot start."
+    },
+    "ar": {
+      "question": "ما نموذج الموافقة ولماذا تحتاجونه؟",
+      "answer": "نموذج الموافقة هو إذنك المكتوب لـ Example Verify بالتواصل مع جامعتك واستلام سجلاتك. بدونه لا يمكننا البدء."
+    }
+  },
+  {
+    "id": "faq-18",
+    "topic": "consent",
+    "en": {
+      "question": "How do I sign the consent form?",
+      "answer": "Download the consent form from the portal, sign it by hand and upload a scan, or sign it electronically in the portal."
+    },
+    "ar": {
+      "question": "كيف أوقّع نموذج الموافقة؟",
+      "answer": "نزّل نموذج الموافقة من البوابة ووقّعه بخط اليد ثم ارفع نسخة ممسوحة، أو وقّعه إلكترونياً في البوابة."
+    }
+  },
+  {
+    "id": "faq-19",
+    "topic": "consent",
+    "en": {
+      "question": "Who can see my personal data and how long do you keep it?",
+      "answer": "Only Example Verify staff working on your case and your university see your data. We keep it for 2 years after the case closes, then delete it."
+    },
+    "ar": {
+      "question": "من يرى بياناتي الشخصية وكم مدة الاحتفاظ بها؟",
+      "answer": "لا يرى بياناتك إلا موظفو Example Verify العاملون على ملفك وجامعتك. نحتفظ بها لمدة سنتين بعد إغلاق الملف ثم نحذفها."
+    }
+  },
+  {
+    "id": "faq-20",
+    "topic": "consent",
+    "en": {
+      "question": "Can I withdraw my consent?",
+      "answer": "Yes, you can withdraw consent at any time by asking staff. Your case then stops, and the refund rules apply."
+    },
+    "ar": {
+      "question": "هل يمكنني سحب موافقتي؟",
+      "answer": "نعم، يمكنك سحب الموافقة في أي وقت بطلب ذلك من الموظفين. يتوقف ملفك عندها، وتنطبق قواعد الاسترداد."
+    }
+  },
+  {
+    "id": "faq-21",
+    "topic": "general",
+    "en": {
+      "question": "How can I check the status of my case?",
+      "answer": "Use your case reference and date of birth in this chat or in the applicant portal to see your case status at any time."
+    },
+    "ar": {
+      "question": "كيف أعرف حالة ملفي؟",
+      "answer": "استخدم رقم الملف وتاريخ الميلاد في هذه المحادثة أو في بوابة المتقدمين لمعرفة حالة ملفك في أي وقت."
+    }
+  },
+  {
+    "id": "faq-22",
+    "topic": "general",
+    "en": {
+      "question": "How do I talk to a person at Example Verify?",
+      "answer": "Ask this assistant to pass you to staff, or email support@example-verify.test. Staff work Sunday to Thursday, 9:00 to 17:00."
+    },
+    "ar": {
+      "question": "كيف أتحدث مع موظف في Example Verify؟",
+      "answer": "اطلب من هذا المساعد تحويلك إلى موظف، أو راسل support@example-verify.test. يعمل الموظفون من الأحد إلى الخميس، من 9:00 إلى 17:00."
+    }
+  },
+  {
+    "id": "faq-23",
+    "topic": "general",
+    "en": {
+      "question": "Can someone else ask about my case for me?",
+      "answer": "Only you can ask about your case, or a representative with a letter of authorisation signed by you and uploaded in the portal."
+    },
+    "ar": {
+      "question": "هل يمكن لشخص آخر السؤال عن ملفي نيابة عني؟",
+      "answer": "لا يسأل عن ملفك إلا أنت، أو ممثل لديه خطاب تفويض موقّع منك ومرفوع في البوابة."
+    }
+  },
+  {
+    "id": "faq-24",
+    "topic": "general",
+    "en": {
+      "question": "I lost my case reference number. How do I find it?",
+      "answer": "Your case reference starts with EV- and is in the confirmation email we sent when you applied. If you cannot find it, email support with your full name."
+    },
+    "ar": {
+      "question": "فقدت رقم ملفي، كيف أجده؟",
+      "answer": "رقم ملفك يبدأ بـ EV- وموجود في رسالة التأكيد التي أرسلناها عند التقديم. إن لم تجده، راسل الدعم باسمك الكامل."
+    }
+  },
+  {
+    "id": "faq-25",
+    "topic": "general",
+    "en": {
+      "question": "Can I verify more than one degree?",
+      "answer": "Yes. Each degree is a separate case with its own case reference and its own fee."
+    },
+    "ar": {
+      "question": "هل يمكنني التحقق من أكثر من شهادة؟",
+      "answer": "نعم. كل شهادة ملف مستقل له رقم ملف خاص ورسوم خاصة."
+    }
+  }
+]

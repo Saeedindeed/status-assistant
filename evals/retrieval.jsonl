@@ -1,0 +1,40 @@
+{"id": "r01", "language": "en", "question": "What is the price of verifying my degree?", "expected": "faq-01"}
+{"id": "r02", "language": "en", "question": "Can I pay by card or bank transfer?", "expected": "faq-02"}
+{"id": "r03", "language": "en", "question": "I want my money back, is that possible?", "expected": "faq-03"}
+{"id": "r04", "language": "en", "question": "Do you offer a faster urgent option?", "expected": "faq-04"}
+{"id": "r05", "language": "en", "question": "My payment went through but the status did not change", "expected": "faq-05"}
+{"id": "r06", "language": "en", "question": "What papers must I upload for my application?", "expected": "faq-06"}
+{"id": "r07", "language": "en", "question": "Is a 15 MB PDF file accepted?", "expected": "faq-07"}
+{"id": "r08", "language": "en", "question": "My diploma is in French, do I need it translated?", "expected": "faq-08"}
+{"id": "r09", "language": "en", "question": "They rejected my transcript, what went wrong?", "expected": "faq-09"}
+{"id": "r10", "language": "en", "question": "My surname changed after marriage, the certificate shows my old name", "expected": "faq-10"}
+{"id": "r11", "language": "en", "question": "Should I mail you the original certificate?", "expected": "faq-11"}
+{"id": "r12", "language": "en", "question": "How many days until the verification is finished?", "expected": "faq-12"}
+{"id": "r13", "language": "en", "question": "Why is my case delayed so long?", "expected": "faq-13"}
+{"id": "r14", "language": "en", "question": "My status says sent to university, what does that mean?", "expected": "faq-14"}
+{"id": "r15", "language": "en", "question": "Can you push the university to reply sooner?", "expected": "faq-15"}
+{"id": "r16", "language": "en", "question": "How will I get the final report?", "expected": "faq-16"}
+{"id": "r17", "language": "en", "question": "Why must I sign a consent form?", "expected": "faq-17"}
+{"id": "r18", "language": "en", "question": "Can I sign the consent electronically?", "expected": "faq-18"}
+{"id": "r19", "language": "en", "question": "How long do you keep my personal data?", "expected": "faq-19"}
+{"id": "r20", "language": "en", "question": "I changed my mind, can I withdraw consent and stop?", "expected": "faq-20"}
+{"id": "r21", "language": "ar", "question": "كم سعر التحقق من الشهادة؟", "expected": "faq-01"}
+{"id": "r22", "language": "ar", "question": "هل أستطيع الدفع بالبطاقة؟", "expected": "faq-02"}
+{"id": "r23", "language": "ar", "question": "أريد استرداد المبلغ الذي دفعته", "expected": "faq-03"}
+{"id": "r24", "language": "ar", "question": "هل عندكم خدمة مستعجلة أسرع؟", "expected": "faq-04"}
+{"id": "r25", "language": "ar", "question": "دفعت ولم تتغير حالة الدفع في الملف", "expected": "faq-05"}
+{"id": "r26", "language": "ar", "question": "ما هي الأوراق والمستندات التي يجب أن أرفعها؟", "expected": "faq-06"}
+{"id": "r27", "language": "ar", "question": "هل تقبلون صيغة PNG وما الحجم الأقصى للملف؟", "expected": "faq-07"}
+{"id": "r28", "language": "ar", "question": "شهادتي باللغة الفرنسية، هل أحتاج ترجمة معتمدة؟", "expected": "faq-08"}
+{"id": "r29", "language": "ar", "question": "تم رفض كشف الدرجات، ما السبب؟", "expected": "faq-09"}
+{"id": "r30", "language": "ar", "question": "اسمي في الشهادة يختلف عن اسمي في جواز السفر", "expected": "faq-10"}
+{"id": "r31", "language": "ar", "question": "هل يجب أن أرسل الشهادة الأصلية بالبريد؟", "expected": "faq-11"}
+{"id": "r32", "language": "ar", "question": "كم يوم عمل يستغرق التحقق؟", "expected": "faq-12"}
+{"id": "r33", "language": "ar", "question": "لماذا تأخر ملفي كل هذا الوقت؟", "expected": "faq-13"}
+{"id": "r34", "language": "ar", "question": "ما معنى أن الملف تم إرساله إلى الجامعة؟", "expected": "faq-14"}
+{"id": "r35", "language": "ar", "question": "هل تستطيعون تسريع رد الجامعة؟", "expected": "faq-15"}
+{"id": "r36", "language": "ar", "question": "كيف أستلم التقرير النهائي؟", "expected": "faq-16"}
+{"id": "r37", "language": "ar", "question": "لماذا تطلبون نموذج الموافقة؟", "expected": "faq-17"}
+{"id": "r38", "language": "ar", "question": "كيف أوقع نموذج الموافقة إلكترونياً؟", "expected": "faq-18"}
+{"id": "r39", "language": "ar", "question": "من يطلع على بياناتي الشخصية؟", "expected": "faq-19"}
+{"id": "r40", "language": "ar", "question": "أريد سحب الموافقة وإيقاف الملف", "expected": "faq-20"}
