@@ -13,6 +13,11 @@ MCP · pytest · Docker · GitHub Actions · AWS (EC2, ECR, S3, IAM, SSM, CloudW
 
 ## Try the demo
 
+**Hosted portfolio demo:** [Applicant Status Assistant on AWS](https://13.49.114.218).
+EC2 in `eu-north-1` runs Docker Compose with PostgreSQL/pgvector and Caddy (public HTTPS).
+The external `/healthz` check passed on 2026-12-03. The hosted service may be stopped to conserve AWS credits.
+The live LLM configuration and automated AWS delivery require end-to-end verification; the results below are archived synthetic evaluations, not live production metrics.
+
 Use **Use sample details**, then select **Continue**. Ask which documents are missing, ask a policy question, or
 request a staff hand-off. The chat shows each tool it uses. You can switch to Arabic or clear the chat to start a
 new session. The default demo runs offline and records hand-offs in a demo queue.
