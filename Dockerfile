@@ -17,7 +17,7 @@ COPY web ./web
 COPY scripts/start.sh ./scripts/start.sh
 RUN uv sync --frozen --no-dev
 
-RUN useradd --create-home --uid 10001 app
+RUN chmod -R a+rX /app && useradd --create-home --uid 10001 app
 USER app
 
 ENV PATH="/app/.venv/bin:$PATH" AUTO_SETUP=false
