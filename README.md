@@ -6,7 +6,7 @@ company FAQ (RAG over pgvector), and hands the conversation to a person when it 
 exposed through an **MCP server**.
 
 FastAPI · Pydantic · SQLAlchemy 2 (async) + Alembic · Postgres + pgvector · hand-written tool-calling agent loop ·
-MCP · pytest · Docker · GitHub Actions · AWS (EC2, ECR, S3, IAM, SSM, CloudWatch).
+MCP · pytest · Docker Compose · GitHub Actions (CI) · AWS EC2, IAM, SSM, CloudWatch Logs · Caddy / HTTPS.
 
 > All data in this project is synthetic: 50 invented applicants and a fictional company, "Example Verify".
 > Never use real applicant or company data without written approval.
@@ -16,7 +16,7 @@ MCP · pytest · Docker · GitHub Actions · AWS (EC2, ECR, S3, IAM, SSM, CloudW
 **Hosted portfolio demo:** [Applicant Status Assistant on AWS](https://13.49.114.218).
 EC2 in `eu-north-1` runs Docker Compose with PostgreSQL/pgvector and Caddy (public HTTPS).
 The external `/healthz` check passed on 2026-12-03. The hosted service may be stopped to conserve AWS credits.
-The live LLM configuration and automated AWS delivery require end-to-end verification; the results below are archived synthetic evaluations, not live production metrics.
+The initial hosted deployment uses the offline adapter. OpenRouter/Nemotron integration is supported; persistent live-model activation and hosted conversational testing have not been confirmed. The results below are archived synthetic evaluations, not live production metrics.
 
 Use **Use sample details**, then select **Continue**. Ask which documents are missing, ask a policy question, or
 request a staff hand-off. The chat shows each tool it uses. You can switch to Arabic or clear the chat to start a
@@ -67,10 +67,10 @@ flowchart LR
     end
     AG <-->|"tool schemas / tool calls"| LLM["llm.py<br/>OpenAI-compatible · Anthropic<br/>· offline fake"]
     T --> DB[("Postgres + pgvector<br/>cases · documents · FAQ vectors<br/>hand-offs · logs")]
-    S3[("S3<br/>faq.json")] -->|"seed.py"| DB
+    FAQ["Bundled bilingual FAQ<br/>data/faq.json"] -->|"seed.py"| DB
     MCP["mcp_server.py<br/>same tools over MCP"] --> T
     STAFF["Staff<br/>GET /v1/handoffs"] --> API
-    API -.->|"JSON log lines"| CW["CloudWatch<br/>metrics + error alarm"]
+    API -.->|"JSON log lines"| CW["CloudWatch Logs"]
 ```
 
 The model never touches the database: it can only ask for a tool, and the code validates the arguments, checks the
@@ -102,8 +102,7 @@ The hashing embedder matches words, not meaning: the 5 misses are paraphrases, e
 the status did not change" for the entry "I paid but my case still says fee pending". CI fails below 0.8. A real multilingual embedding model (`EMBEDDER=openai`) should
 beat it on the same file before it replaces it.
 
-**Tests:** 57 tests on SQLite, 93 with Postgres + pgvector (the database tests run on both). All use a scripted
-fake model; no network.
+**Tests:** The recorded release CI on 2026-12-03 passed 95 tests, lint, the retrieval gate, the offline evaluation harness, and the Docker build ([CI run](https://github.com/Saeedindeed/status-assistant/actions/runs/47103715684)). Model-dependent unit tests use scripted responses; the archived real-model evaluation is separate.
 
 ## How to run
 
@@ -171,18 +170,30 @@ make docker             # docker compose up --build -d, then http://localhost:80
 The container runs as a non-root user, applies the Alembic migrations, loads the data if the database is empty and
 starts uvicorn (`scripts/start.sh`).
 
-### AWS
+### AWS (deployed portfolio scope)
 
-Step by step, with the IAM policy JSON files, in [`deploy/aws/README.md`](deploy/aws/README.md): account safety
-and a budget alarm, ECR, a private S3 bucket for the FAQ, an EC2 instance with a least-privilege role, GitHub OIDC
-(no AWS keys in GitHub), deploy through SSM, CloudWatch logs, metrics and an error alarm, and HTTPS options.
-CI (`.github/workflows/ci.yml`) runs lint, tests on Postgres, the retrieval gate and a Docker build on every push;
-`deploy.yml` runs only after CI succeeds on `main`, and skips itself until the AWS secrets exist.
+```mermaid
+flowchart TD
+    U[Browser] -->|HTTPS 443| C[Caddy / Let's Encrypt]
+    subgraph EC2["AWS EC2 · eu-north-1"]
+        C -->|127.0.0.1:8000| A[FastAPI + agent]
+        A --> D[(PostgreSQL + pgvector)]
+    end
+    A -.-> L[CloudWatch Logs]
+    S[Systems Manager] -.-> EC2
+    G[GitHub Actions CI] -->|Lint, test, build| I[Verified source / Docker build]
+```
+
+- Dedicated Amazon Linux 2023 EC2 instance, Docker Compose, encrypted storage and public HTTPS via Caddy.
+- API bound to loopback; PostgreSQL is not exposed publicly. Staff case and hand-off routes are blocked at the public reverse proxy.
+- AWS Systems Manager provides administration without opening SSH. CloudWatch Logs is configured for application logging.
+- On December 3, 2026, both application and database containers reported healthy, Let's Encrypt issued the IP certificate, and an external HTTPS request to `/healthz` returned `{"status":"ok"}`.
+- CI runs lint, SQLite/PostgreSQL tests, retrieval checks and a Docker build. The [AWS deployment guide](deploy/aws/README.md) and ECR/OIDC workflow are available for future automation; automated AWS delivery, S3 FAQ storage and advanced CloudWatch metrics/alarms are outside the current deployed scope.
+- The non-root image startup permission issue was repaired on the host and addressed in the repository Dockerfile. The revised image is not yet verified on the hosted instance.
 
 ## Limits (honest)
 
-- **Not deployed yet**: the AWS setup is written and the workflow is ready, but there is no live URL and no
-  CloudWatch dashboard screenshot in this README yet.
+- **Portfolio demo, not production**: HTTPS liveness is verified; hosted real-model activation and full end-to-end conversation testing remain unconfirmed. Automated AWS delivery and advanced monitoring are deferred. The demo can be stopped to conserve credits.
 - **Identity check is weak by design**: a case reference + date of birth is enough for a demo, not for production.
   Real use needs a one-time code to the applicant's registered email or phone.
 - **The eval is small and synthetic**: 40 conversations, one run per model, temperature 0. It checks actions
